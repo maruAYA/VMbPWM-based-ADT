@@ -2,6 +2,11 @@
 
 ***
 
+### Updated on 26.12.17
+We have added the theoretical SNR calculation method mentioned in the revised Opimized-order VMbPWM paper to the SIMULATION folders. You can check the history to locate their paths. 
+
+Two switches, including if_Enum_in_delta and if_Reorder, are provided to control whether performing SNR's lower bound calculation and whether performing SNR calculation for the optimized order. The PAPR and EVMComp are two constant factors, canceling the EVM's scaling and SNR calculation difference raised in the SNR simulation. 
+
 ## Updated on 26.10.29
 
 We have added bitstreams, simulations and reports of the newly proposed Optimized-order VMbPWM ADT to the corresponding folders. You can check the history to locate their paths. 
